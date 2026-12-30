@@ -1,5 +1,13 @@
 # Emma Fork
 
+> **Archived (DEVX2-1232).** This fork is retired and no longer maintained. Emma's GitHub Actions runners
+> use the upstream `gha-runner-scale-set` and `gha-runner-scale-set-controller` charts
+> (`oci://ghcr.io/actions/actions-runner-controller-charts`, ARC 0.15.1 in production since 2026-12-30).
+> The Docker-in-Docker customisation below is now a kustomize patch applied by the Helm post-renderer in
+> [emma-github-runner-provisioning](https://github.com/emma-sleep/emma-github-runner-provisioning)
+> (`kustomize/gha-runner-scale-set-*`). See `docs/actions-runner-controller.md` there.
+> Do not use the `emma-sleep/*` tags or the `DEVX2-375-fix-cves` branch of this repository for new work.
+
 This is a fork of the [Actions Runner Controller](https://github.com/actions/actions-runner-controller) repository, which is a Kubernetes operator that orchestrates and scales self-hosted runners for GitHub Actions.
 
 This fork is maintained by the Emma Developer Experience team to support our GitHub Actions infrastructure.
